@@ -1,0 +1,13 @@
+onboarding = false
+
+[keys]
+prefix = "ctrl+n"
+switch_tab = "ctrl+1..9"
+switch_workspace = "ctrl+shift+1..9"
+new_workspace = "ctrl+shift+n"
+new_tab = "ctrl+t"
+close_tab = "ctrl+w"
+focus_pane_left = "shift+left"
+focus_pane_down = "shift+down"
+focus_pane_up = "shift+up"
+focus_pane_right = "shift+right"
